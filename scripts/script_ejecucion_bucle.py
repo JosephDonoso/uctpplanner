@@ -49,7 +49,7 @@ def main():
         config_solver = mezclar_configuraciones(config_solver_base, {
             "dominio": {"json_path": str(INSTANCIA_TEMP)},
             "ejecucion": {"seed": s},
-            "salida": {"guardar_graficos": False},
+            "salida": {"guardar_graficos": False, "ruta_resultados": str(RESULTADOS)},
         })
         solver_main(config_solver)
 

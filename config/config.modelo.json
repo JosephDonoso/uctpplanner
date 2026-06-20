@@ -13,18 +13,18 @@
     "max_reintentos": 100
   },
   "ssp": {
-    "alfa": 1,
+    "alfa": 0.25,
     "cv_ideal": 0.1,
     "ventana_ideal": 4
   },
   "uctp": {
-    "max_iteraciones": 100,
-    "max_iteraciones_sin_mejora": 50,
-    "tamano_lista_tabu": 25,
-    "tamano_vecindario": 50,
+    "max_iteraciones": 200,
+    "max_iteraciones_sin_mejora": 100,
+    "tamaño_lista_tabu": 25,
+    "tamaño_vecindario": 100,
     "resolver_ssp": true,
-    "busqueda_guiada": false,
-    "proporcion_guiada": 0.7
+    "busqueda_guiada": true,
+    "proporcion_guiada": 0.75
    },
   "flujo": {
     "max_iteraciones": 1

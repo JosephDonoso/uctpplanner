@@ -154,7 +154,7 @@ def _postprocesar_y_exportar(
 ) -> None:
   """Genera gráficos, guarda resultados y exporta el JSON final."""
   if resultados:
-    resultados_plt = resultados[:100]
+    resultados_plt = resultados
 
     # Mejor resultado global (de todos los resultados, no solo primeros 100)
     mejor_resultado = min(resultados, key=lambda r: r[2])

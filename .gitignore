@@ -8,6 +8,8 @@ __pycache__/
 .ruff_cache/
 *.log
 
+analitics/
+tft/
 data/output/*
 !data/output/.gitkeep
 

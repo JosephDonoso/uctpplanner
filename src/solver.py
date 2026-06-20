@@ -2153,6 +2153,8 @@ class UCTP:
         vecindario.remove(X)
 
   def _actualizar_lista_tabu(self, X: Nodo):
+    if self.tamaño_lista_tabu <= 0:
+      return
     if len(self.lista_tabu) >= self.tamaño_lista_tabu:
       self.lista_tabu.pop(0)
     self.lista_tabu.append(X)
