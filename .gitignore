@@ -17,3 +17,5 @@ data/output/*
 results.txt
 warnings_logs.txt
 graficos_optimizacion.png
+data/input/_batch_temp.json
+data/input/sintetica.json

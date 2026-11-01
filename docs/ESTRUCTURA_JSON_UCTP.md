@@ -117,7 +117,9 @@ Campos observados:
 Objeto para guardar restricciones/parámetros del problema.
 
 Campos soportados por el proyecto:
-- `restricciones.MAX_CARGA_DIARIA` (int): máximo de horas PUCV de clases por día para un profesor.
+- `restricciones.MAX_CARGA_DIARIA` (int): máximo de horas PUCV de clases por día para un profesor. Cada bloque dura 2 horas, así que el límite por defecto de cada profesor es `MAX_CARGA_DIARIA / 2` bloques (8 → 4).
+- `restricciones.PROFESORES[].max_carga_diaria` (int): límite diario del profesor **en bloques**; si es igual a `MAX_CARGA_DIARIA` se interpreta como el valor por defecto, y con `respeta_max_carga_diaria: false` el profesor no tiene límite diario.
+- `restricciones.PROFESORES[].max_carga_semanal`: máximo de días con clases (`"default"`: 3 si tiene hasta seis clases semanales, 4 si tiene más).
 - `restricciones.MAX_CARGA_BLOQUE` (int): máximo de clases por bloque.
 
 Notas:

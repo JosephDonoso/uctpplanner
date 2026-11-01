@@ -54,32 +54,44 @@ def mezclar_configuraciones(base: Dict[str, Any], override: Optional[Dict[str, A
   return resultado
 
 
+# Claves del planificador anterior que el motor del manuscrito ya no usa.
+CLAVES_OBSOLETAS = (
+  ("greedy", "umbral_varianza_aceptable",
+   "la matriz de compatibilidad usa la tolerancia de CV institucional 0.10."),
+  ("greedy", "umbral_compatibilidad_intercurso",
+   "la agrupación de cursos usa beta = 0.25, fijo en el motor."),
+  ("uctp", "tamaño_lista_tabu",
+   "la capacidad de la lista tabú es ceil(sqrt(clases movibles))."),
+  ("uctp", "tamano_lista_tabu",
+   "la capacidad de la lista tabú es ceil(sqrt(clases movibles))."),
+  ("uctp", "busqueda_guiada", "la búsqueda guiada no forma parte del motor."),
+  ("uctp", "proporcion_guiada", "la búsqueda guiada no forma parte del motor."),
+)
+
+
 def configuracion_por_defecto() -> Dict[str, Any]:
   return {
     "dominio": {
       "json_path": "data/input/test.json",
       "institucion": "PUCV - Escuela de Ingeniería en Informática",
       "semestre": "2025-1",
-      "max_carga_diaria": 8,
-      "max_carga_bloque": 15,
+      "max_carga_diaria": None,
+      "max_carga_bloque": None,
     },
     "greedy": {
-      "umbral_varianza_aceptable": 0.05,
-      "umbral_compatibilidad_intercurso": 0.25,
       "asignacion_inteligente": True,
-      "max_reintentos": 100,
+      "max_reintentos": 500,
     },
     "ssp": {
       "alfa": 1,
-      "cv_ideal": 0.1,
-      "ventana_ideal": 4,
+      "busqueda_local": True,
     },
     "uctp": {
-      "max_iteraciones": 100,
-      "max_iteraciones_sin_mejora": 50,
-      "tamaño_lista_tabu": 20,
+      "max_iteraciones": 200,
+      "max_iteraciones_sin_mejora": 200,
       "tamaño_vecindario": 50,
       "resolver_ssp": True,
+      "tiempo_limite_segundos": None,
     },
     "flujo": {
       "max_iteraciones": 1,

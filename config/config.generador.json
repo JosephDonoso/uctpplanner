@@ -1,82 +1,29 @@
 {
-  "seed": 42,
-  "output": "../data/input/test.json",
+  "seed": 1,
+  "grupo": "BASE",
+  "output": "../data/input/sintetica.json",
   "metadatos": {
-    "institucion": "PUCV - Escuela de Ingeniería en Informática",
+    "institucion": "Instancia sintética (generador calibrado)",
     "semestre": "2025-1"
   },
-  "restricciones": {
-    "MAX_CARGA_DIARIA": 8,
-    "MAX_CARGA_BLOQUE": 15,
-    "prob_restriccion_teorica_dias_distintos": 0.6,
-    "prob_restriccion_teorica_separadas_1_dia": 0.05,
-    "bloques_protegidos": [
-      {
-        "dia": "Ju",
-        "bloque": "7-8"
-      }
-    ]
-  },
-  "tiempos": {
-    "dias": ["Lu", "Ma", "Mi", "Ju", "Vi"],
-    "bloques_diarios": 7,
-    "bloques_totales": 35
-  },
-  "cantidades": {
-    "asignaturas": 70,
-    "paralelos_max": 4,
-    "paralelos_min": 1,
-    "media_paralelos_por_asignatura": 1.48,
-    "paralelos_std": 0.8,
-    "prob_asignatura_con_ayudantia": 0.35,
-    "sesiones_max": 3,
-    "sesiones_min": 2,
-    "media_sesiones_por_asignatura": 2.3,
-    "sesiones_std": 0.5,
-    "maestros": 50,
-    "paralelos_max_por_maestro": 4,
-    "paralelos_min_por_maestro": 1,
-    "media_paralelos_por_maestro": 2.3,
-    "paralelos_maestro_std": 0.7,
-    "prob_disponibilidad_maestro_bloque": 0.7,
-    "estudiantes": 1200,
-    "asignaturas_max_por_estudiante": 7,
-    "asignaturas_min_por_estudiante": 0,
-    "media_asignaturas_por_estudiante": 3.2,
-    "asignaturas_std": 1.2,
-    "carreras": 3,
-    "semestre_min_por_carrera": 8,
-    "semestre_max_por_carrera": 12,
-    "media_semestres_por_carrera": 9.5,
-    "semestres_std": 1.5,
-    "prob_curso_base_para_estudiante": 0.88,
-    "prob_asignatura_sin_curso": 0.1,
-    "prob_asignaturas_preasignadas": 0.01,
-    "prob_un_maestro_por_paralelo_compartido": 0.7,
-    "max_maestros_por_asignatura": 2
-  },
-  "nombres": {
-    "prefijo_asignatura": "ASG",
-    "prefijo_maestro": "DOC",
-    "prefijo_estudiante": "EST",
-    "prefijo_carrera": "CAR"
-  },
-  "tipos_clases": [
-    {
-      "tipo": "Cát",
-      "peso": 0.45
-    },
-    {
-      "tipo": "Ay.",
-      "peso": 0.25
-    },
-    {
-      "tipo": "Lab",
-      "peso": 0.2
-    },
-    {
-      "tipo": "Tal",
-      "peso": 0.1
-    }
-  ]
+  "reintentos_construccion": 20,
+  "max_candidatos": 1000,
+  "parametros": {
+    "cursos_por_nivel": [4, 6, 6, 6, 6, 2],
+    "estudiantes": 500,
+    "media_carga_estudiante": 3.12,
+    "de_carga_estudiante": 1.6,
+    "de_paralelos": 0.8,
+    "media_clases_semanales": 2.59,
+    "de_clases_semanales": 0.7,
+    "decaimiento_nivel": 0.85,
+    "prob_disponibilidad": 0.66,
+    "prob_preasignacion": 0.1,
+    "max_carga_diaria_bloques": 4,
+    "media_carga_docente": 2.0,
+    "de_carga_docente": 3.25,
+    "max_carga_docente": 12,
+    "prob_dos_docentes": 0.07,
+    "prob_reutilizar_docente": 0.5
+  }
 }
